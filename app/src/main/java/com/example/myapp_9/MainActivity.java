@@ -1,10 +1,14 @@
 package com.example.myapp_9;
 
+import android.graphics.Typeface;
 import android.os.Bundle;
 import android.view.View;
+import android.view.ViewGroup;
+import android.widget.TextView;
 
 import androidx.activity.EdgeToEdge;
 import androidx.appcompat.app.AppCompatActivity;
+import androidx.core.content.res.ResourcesCompat;
 import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
@@ -21,6 +25,9 @@ public class MainActivity extends AppCompatActivity {
 
         BottomNavigationView bottomNav = findViewById(R.id.bottomNavigation);
         
+        // Принудительно устанавливаем шрифт программно
+        applyFontToBottomNavigation(bottomNav);
+
         // По умолчанию скрываем меню, если мы на экране онбординга
         bottomNav.setVisibility(View.GONE);
 
@@ -80,5 +87,30 @@ public class MainActivity extends AppCompatActivity {
         getSupportFragmentManager().beginTransaction()
                 .replace(R.id.fragment_container, fragment)
                 .commit();
+    }
+
+    private void applyFontToBottomNavigation(BottomNavigationView navigationView) {
+        Typeface typeface = ResourcesCompat.getFont(this, R.font.droidsans);
+        // Используем post, чтобы дождаться, пока иерархия будет полностью построена
+        navigationView.post(() -> {
+            ViewGroup menuView = (ViewGroup) navigationView.getChildAt(0);
+            for (int i = 0; i < menuView.getChildCount(); i++) {
+                View itemView = menuView.getChildAt(i);
+                // В Material3 метки находятся внутри контейнера, который может иметь разные ID
+                // Мы будем искать TextView рекурсивно
+                findAndApplyFont(itemView, typeface);
+            }
+        });
+    }
+
+    private void findAndApplyFont(View view, Typeface typeface) {
+        if (view instanceof TextView) {
+            ((TextView) view).setTypeface(typeface);
+        } else if (view instanceof ViewGroup) {
+            ViewGroup group = (ViewGroup) view;
+            for (int i = 0; i < group.getChildCount(); i++) {
+                findAndApplyFont(group.getChildAt(i), typeface);
+            }
+        }
     }
 }

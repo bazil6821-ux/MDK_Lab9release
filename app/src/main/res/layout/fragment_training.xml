@@ -4,24 +4,25 @@
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="#F9F8FF"
+    android:background="#F8F8F8"
     android:fitsSystemWindows="false">
 
     <!-- 1. Background Layer -->
     <View
         android:id="@+id/topLavenderBg"
-        android:layout_width="match_parent"
-        android:layout_height="0dp"
-        android:background="#F9F8FF"
+        android:layout_width="415dp"
+        android:layout_height="268dp"
+        android:background="#F8F8F8"
         app:layout_constraintBottom_toTopOf="@+id/guidelineWave"
-        app:layout_constraintTop_toTopOf="parent" />
+        app:layout_constraintTop_toTopOf="parent"
+        tools:layout_editor_absoluteX="-4dp" />
 
     <androidx.constraintlayout.widget.Guideline
         android:id="@+id/guidelineWave"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:orientation="horizontal"
-        app:layout_constraintGuide_percent="0.4" />
+        app:layout_constraintGuide_begin="280dp" />
 
     <!-- ivWave extended to bottom of parent, acting as the white background -->
 
@@ -144,7 +145,7 @@
         android:id="@+id/tvRunning"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_marginBottom="240dp"
+        android:layout_marginBottom="350dp"
         android:fontFamily="@font/droidsans_bold"
         android:text="@string/running"
         android:textColor="#1F1F1F"
@@ -158,7 +159,7 @@
         android:id="@+id/llDifficulty"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_marginTop="16dp"
+        android:layout_marginTop="22dp"
         android:gravity="center"
         android:orientation="horizontal"
         app:layout_constraintEnd_toEndOf="parent"
@@ -201,9 +202,9 @@
         android:id="@+id/tvDescription"
         android:layout_width="0dp"
         android:layout_height="wrap_content"
-        android:layout_marginStart="35dp"
-        android:layout_marginTop="16dp"
-        android:layout_marginEnd="35dp"
+        android:layout_marginStart="30dp"
+        android:layout_marginTop="22dp"
+        android:layout_marginEnd="30dp"
         android:fontFamily="@font/droid_sans"
         android:gravity="center"
         android:lineSpacingExtra="4dp"
@@ -219,7 +220,7 @@
         android:id="@+id/cvSpeed"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_marginTop="20dp"
+        android:layout_marginTop="22dp"
         app:cardBackgroundColor="#D0FE71"
         app:cardCornerRadius="15dp"
         app:cardElevation="0dp"

@@ -19,15 +19,19 @@
         <item name="cornerSizeBottomLeft">0dp</item>
     </style>
 
-    <style name="BottomNavText" parent="TextAppearance.Material3.BodySmall" />
+    <style name="BottomNavText" parent="TextAppearance.Material3.BodySmall">
+        <item name="android:fontFamily">@font/droidsans_bold</item>
+        <item name="fontFamily">@font/droidsans_bold</item>
+    </style>
 
     <style name="BottomNavText.Active" parent="BottomNavText">
-        <item name="android:textSize">11sp</item>
-        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:textStyle">normal</item>
     </style>
 
     <style name="BottomNavText.Inactive" parent="BottomNavText">
-        <item name="android:textSize">11sp</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:textStyle">normal</item>
     </style>
 
     <style name="TextAppearance.App.Regular" parent="TextAppearance.Material3.BodyMedium">
