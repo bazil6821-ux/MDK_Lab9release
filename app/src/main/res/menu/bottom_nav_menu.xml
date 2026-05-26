@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_dashboard"
+        android:icon="@drawable/frame_433__3_"
+        android:title="Dashboard" />
+    <item
+        android:id="@+id/nav_training"
+        android:icon="@drawable/frame_433_2"
+        android:title="Training" />
+    <item
+        android:id="@+id/nav_diet"
+        android:icon="@drawable/frame_435"
+        android:title="Nutrition" />
+    <item
+        android:id="@+id/nav_profile"
+        android:icon="@drawable/frame_436"
+        android:title="Profile" />
+</menu>

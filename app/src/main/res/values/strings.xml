@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">Exergize</string>
+    <string name="logo_text">EXERGIZE</string>
+    <string name="onboarding_title">Waffles are just\npancakes with abs</string>
+    <string name="onboarding_desc">Our recipes and workouts are the perfect way to start your day. Sweat hard, then have a snack or drink. Whatever you prefer!</string>
+    <string name="get_started">Get Started</string>
+
+    <string name="dashboard_subtitle">EVERYDAY WE\'RE MUSCLE\'N</string>
+    <string name="dashboard_greeting">Hello, Kakashi 👋</string>
+    <string name="my_plan">My Plan</string>
+    <string name="workout">Workout</string>
+    <string name="workout_time">2 hours</string>
+    <string name="meditate">Meditate</string>
+    <string name="meditate_time">1 hour</string>
+    <string name="food">Food</string>
+    <string name="food_kcal">1832 kcal</string>
+    <string name="lets_go">Let\'s Go</string>
+    <string name="weekly_stats">Weekly Stats</string>
+    <string name="most_active_label">Most Active: </string>
+    <string name="friday"> Friday</string>
+
+    <string name="training_subtitle">TOO MUCH PROTEIN? NO WHEY, MATE!</string>
+    <string name="training_title">Choose a training\nfor today 🔥</string>
+    <string name="running">Running</string>
+    <string name="beginner">Beginner</string>
+    <string name="intermediate">Intermediate</string>
+    <string name="advanced">Advanced</string>
+    <string name="running_desc">Running refers to terrestrial locomotion allowing humans and other animals to move rapidly on foot.</string>
+    <string name="speed_value">14 km/h</string>
+
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_training">Training</string>
+    <string name="nav_diet">Diet</string>
+    <string name="nav_profile">Profile</string>
+    <string name="desc_option">Option</string>
+    <string name="desc_wave">Wave background</string>
+</resources>

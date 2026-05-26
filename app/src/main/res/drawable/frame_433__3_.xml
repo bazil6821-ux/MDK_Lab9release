@@ -1,0 +1,36 @@
+<!--
+  ~ Copyright (C) 2026 The Android Open Source Project
+  ~
+  ~ Licensed under the Apache License, Version 2.0 (the "License");
+  ~ you may not use this file except in compliance with the License.
+  ~ You may obtain a copy of the License at
+  ~
+  ~      http://www.apache.org/licenses/LICENSE-2.0
+  ~
+  ~ Unless required by applicable law or agreed to in writing, software
+  ~ distributed under the License is distributed on an "AS IS" BASIS,
+  ~ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  ~ See the License for the specific language governing permissions and
+  ~ limitations under the License.
+  -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="51dp"
+    android:height="32dp"
+    android:viewportWidth="51"
+    android:viewportHeight="32">
+  <group android:translateY="4">
+  <path
+      android:pathData="M22.482,6.304C22.45,6.304 22.418,6.307 22.386,6.315C19.416,7.047 17,10.264 17,13.488C17,17.545 20.3,20.844 24.357,20.844C28.014,20.844 31.07,18.24 31.624,14.649C31.628,14.62 31.642,14.533 31.56,14.436C31.482,14.344 31.358,14.29 31.228,14.29C29.817,14.29 28.74,14.323 27.899,14.347C25.863,14.408 25.021,14.431 24.189,13.814C22.935,12.884 22.829,11.288 22.829,6.595C22.829,6.51 22.793,6.44 22.721,6.385C22.654,6.332 22.569,6.304 22.482,6.304ZM24.357,22.344C19.473,22.344 15.5,18.372 15.5,13.488C15.5,9.616 18.428,5.745 22.027,4.859C22.589,4.721 23.193,4.85 23.647,5.203C24.08,5.543 24.329,6.05 24.329,6.595C24.329,10.979 24.477,12.16 25.082,12.608C25.479,12.901 26.023,12.899 27.856,12.847C28.708,12.823 29.799,12.79 31.228,12.79C31.798,12.79 32.335,13.035 32.699,13.46C33.037,13.854 33.185,14.37 33.107,14.878C32.439,19.204 28.759,22.344 24.357,22.344Z"
+      android:fillColor="#252727"
+      android:fillType="evenOdd"/>
+  <group>
+    <clip-path
+        android:pathData="M25.974,1H36.393V11.29H25.974V1Z"
+        android:fillType="evenOdd"/>
+    <path
+        android:pathData="M27.511,2.502C27.401,5.021 27.564,8.275 27.64,9.564C27.644,9.641 27.7,9.697 27.776,9.701C28.804,9.76 32.346,9.924 34.893,9.549C34.899,8.145 33.938,6.241 32.491,4.795C31.007,3.313 29.251,2.502 27.533,2.502H27.511ZM30.815,11.29C29.505,11.29 28.352,11.237 27.689,11.199C26.855,11.15 26.191,10.485 26.143,9.651C26.065,8.329 25.896,4.97 26.016,2.372C26.049,1.617 26.659,1.016 27.405,1.003C29.542,0.941 31.747,1.933 33.551,3.734C35.309,5.491 36.425,7.8 36.393,9.617C36.381,10.326 35.866,10.918 35.17,11.023C33.812,11.228 32.222,11.29 30.815,11.29Z"
+        android:fillColor="#252727"
+        android:fillType="evenOdd"/>
+  </group>
+  </group>
+</vector>

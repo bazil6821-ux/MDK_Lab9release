@@ -1,0 +1,242 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F9F8FF"
+    android:fitsSystemWindows="false">
+
+    <!-- 1. Background Layer -->
+    <View
+        android:id="@+id/topLavenderBg"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:background="#F9F8FF"
+        app:layout_constraintBottom_toTopOf="@+id/guidelineWave"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guidelineWave"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        app:layout_constraintGuide_percent="0.4" />
+
+    <!-- ivWave extended to bottom of parent, acting as the white background -->
+
+    <!-- 2. Content Layers (Drawn on top) -->
+    <ImageView
+        android:id="@+id/ivWave"
+        android:layout_width="match_parent"
+        android:layout_height="480dp"
+        android:scaleType="fitXY"
+        android:src="@drawable/vector_74"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/topLavenderBg"
+        app:layout_constraintVertical_bias="0.0"
+        app:tint="@color/white"
+        tools:layout_editor_absoluteX="0dp" />
+
+    <TextView
+        android:id="@+id/tvSubtitle"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="32dp"
+        android:layout_marginTop="30dp"
+        android:layout_marginEnd="32dp"
+        android:letterSpacing="0.05"
+        android:text="@string/training_subtitle"
+        android:textColor="#9E9E9E"
+        android:textSize="11sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        android:fontFamily="@font/droid_sans"/>
+
+    <TextView
+        android:id="@+id/tvTitle"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="32dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginEnd="32dp"
+        android:lineSpacingExtra="4dp"
+        android:text="@string/training_title"
+        android:textColor="#1F1F1F"
+        android:textSize="28sp"
+        android:fontFamily="@font/droidsans_bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvSubtitle" />
+
+    <!-- Central Interactive Area -->
+    <View
+        android:id="@+id/circleGlow"
+        android:layout_width="300dp"
+        android:layout_height="300dp"
+        android:background="@drawable/radial_glow"
+        app:layout_constraintBottom_toTopOf="@id/tvRunning"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvTitle"
+        app:layout_constraintVertical_bias="0.3" />
+
+    <ImageView
+        android:id="@+id/circleMiddle"
+        android:layout_width="170dp"
+        android:layout_height="170dp"
+        android:src="@drawable/ellipse_638"
+        app:layout_constraintBottom_toBottomOf="@id/circleGlow"
+        app:layout_constraintEnd_toEndOf="@id/circleGlow"
+        app:layout_constraintStart_toStartOf="@id/circleGlow"
+        app:layout_constraintTop_toTopOf="@id/circleGlow"
+        app:tint="#F6F6FD" />
+
+    <ImageView
+        android:id="@+id/circleInner"
+        android:layout_width="130dp"
+        android:layout_height="130dp"
+        android:src="@drawable/ellipse_638"
+        app:layout_constraintBottom_toBottomOf="@id/circleMiddle"
+        app:layout_constraintEnd_toEndOf="@id/circleMiddle"
+        app:layout_constraintStart_toStartOf="@id/circleMiddle"
+        app:layout_constraintTop_toTopOf="@id/circleMiddle"
+        app:tint="@color/white" />
+
+    <ImageView
+        android:id="@+id/ivShoe"
+        android:layout_width="60dp"
+        android:layout_height="60dp"
+        android:src="@drawable/noun_running_shoe_1200375_1"
+        app:layout_constraintBottom_toBottomOf="@id/circleInner"
+        app:layout_constraintEnd_toEndOf="@id/circleInner"
+        app:layout_constraintStart_toStartOf="@id/circleInner"
+        app:layout_constraintTop_toTopOf="@id/circleInner"
+        app:tint="#7C69FF" />
+
+    <ImageView
+        android:id="@+id/ivKettlebell"
+        android:layout_width="35dp"
+        android:layout_height="35dp"
+        android:src="@drawable/group"
+        app:layout_constraintBottom_toBottomOf="@id/circleMiddle"
+        app:layout_constraintEnd_toStartOf="@id/circleMiddle"
+        app:layout_constraintHorizontal_bias="0.6"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@id/circleMiddle"
+        app:tint="#000000" />
+
+    <ImageView
+        android:id="@+id/ivRings"
+        android:layout_width="35dp"
+        android:layout_height="35dp"
+        android:src="@drawable/vector"
+        app:layout_constraintBottom_toBottomOf="@id/circleMiddle"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.4"
+        app:layout_constraintStart_toEndOf="@id/circleMiddle"
+        app:layout_constraintTop_toTopOf="@id/circleMiddle"
+        app:tint="#000000" />
+
+    <!-- Bottom Text and Controls -->
+    <TextView
+        android:id="@+id/tvRunning"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="240dp"
+        android:fontFamily="@font/droidsans_bold"
+        android:text="@string/running"
+        android:textColor="#1F1F1F"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <LinearLayout
+        android:id="@+id/llDifficulty"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:gravity="center"
+        android:orientation="horizontal"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvRunning">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="@string/beginner"
+            android:textColor="@color/dark_button"
+            android:textSize="13sp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_level_selected"
+            android:backgroundTint="#1F1F1F"
+            android:fontFamily="@font/droidsans_bold"
+            android:paddingHorizontal="24dp"
+            android:paddingVertical="10dp"
+            android:text="@string/intermediate"
+            android:textColor="@color/white"
+            android:textSize="14sp" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="@string/advanced"
+            android:textColor="@color/dark_button"
+            android:textSize="13sp"
+            android:fontFamily="@font/droid_sans"/>
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tvDescription"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="35dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginEnd="35dp"
+        android:fontFamily="@font/droid_sans"
+        android:gravity="center"
+        android:lineSpacingExtra="4dp"
+        android:text="@string/running_desc"
+        android:textColor="#9E9E9E"
+        android:textSize="14sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/llDifficulty"
+        />
+
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/cvSpeed"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        app:cardBackgroundColor="#D0FE71"
+        app:cardCornerRadius="15dp"
+        app:cardElevation="0dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvDescription"
+        app:strokeColor="@color/white">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingHorizontal="56dp"
+            android:paddingVertical="10dp"
+            android:text="@string/speed_value"
+            android:textColor="#1F1F1F"
+            android:textSize="22sp"
+            android:fontFamily="@font/droidsans_bold" />
+    </com.google.android.material.card.MaterialCardView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
